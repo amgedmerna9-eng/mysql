@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "express": "^5.3.0",
+    "mysql2": "^3.27.0"
+  },
+  "scripts": {
+    "dev": "node --watch main.js",
+    "start": "node main.js"
+  }
+}
